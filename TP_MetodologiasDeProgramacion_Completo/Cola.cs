@@ -6,12 +6,20 @@ using System.Threading.Tasks;
 
 namespace TP_MetodologiasDeProgramacion_Completo
 {
-    internal class Cola : Coleccionable
+    internal class Cola : Coleccionable, Agregado
     {
         private List<Comparable> items;
         public Cola()
         {
             items = new List<Comparable>();
+        }
+        public Iterador crearIterador()
+        {
+            return new IteradorCola(this);
+        }
+        public List<Comparable> getItems()
+        {
+            return items;
         }
         public void encolar(Comparable c)
         {

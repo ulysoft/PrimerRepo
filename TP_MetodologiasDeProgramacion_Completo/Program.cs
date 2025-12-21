@@ -9,6 +9,7 @@ using System;
  */
 Pila pila = new Pila();
 Cola cola = new Cola();
+Conjunto conjunto = new Conjunto();
 ColeccionMultiple multiple = new ColeccionMultiple(pila, cola); //Ejercicio 9 - Practica 1
 /*
  * llenar(pila);
@@ -18,9 +19,40 @@ ColeccionMultiple multiple = new ColeccionMultiple(pila, cola); //Ejercicio 9 - 
  */
 llenarAlumnos(pila);
 llenarAlumnos(cola);
+llenarAlumnos(conjunto);
+//informar(pila);
+//informar(cola);
+//informar(multiple); //Ejercicio 9 - Practica 1
+
+//Practica 2 - Ejercicio 7 y 9
+Console.WriteLine("\nPractica 2 - Ejercicio 7 y 9\n");
+imprimirElementos(pila);
+imprimirElementos(cola);
+imprimirElementos(conjunto);
+Console.ReadKey();
+
+Console.WriteLine("\nOPCIONAL Practica 2 - Ejercicio 12");
+Alumno alumnoPromedio = new Alumno(nombreAleatorio(), new Random().Next(99999999), new Random().Next(999999), 6);
+cambiarEstrategia(pila, new xPromedio());
+AgregadoFiltro mayores = new AgregadoFiltro(pila, alumnoPromedio);
+imprimirElementos(mayores);
+Console.ReadKey();
+
+Console.WriteLine("\nPractica 2 - Ejercicio 9\n");
+Console.WriteLine("\nEstrategia xNombre\n");
 informar(pila);
-informar(cola);
-informar(multiple); //Ejercicio 9 - Practica 1
+
+Console.WriteLine("\nEstrategia xLegajo\n");
+cambiarEstrategia(pila, new xLegajo());
+informar(pila);
+
+Console.WriteLine("\nEstrategia xPromedio\n");
+cambiarEstrategia(pila, new xPromedio());
+informar(pila);
+
+Console.WriteLine("\nEstrategia xDNI\n");
+cambiarEstrategia(pila, new xDNI());
+informar(pila);
 
 Console.ReadKey();
 
@@ -64,7 +96,48 @@ static void llenarAlumnos(Coleccionable lista)
 {
     for (int i = 1; i <= 20; i++)
     {
-        Comparable nuevo = new Alumno("Alumno "+i, new Random().Next(999999999), new Random().Next(99999), new Random().Next(4,10));
+        Comparable nuevo = new Alumno(nombreAleatorio(), new Random().Next(999999999), new Random().Next(99999), new Random().Next(4,10));
+        ((Alumno)nuevo).cambiarEstrategia(new xNombre()); //Por defecto los alumnos se comparan por Legajo
         lista.agregar(nuevo);
+    }
+}
+
+static string nombreAleatorio()
+{
+    //Metodo auxiliar para crear nombres aleatorios
+    string[] nombres={"Olivia", "Emilia", "Isabella", "Catalina", "Emma", "Felipe", "Mateo", "Benjamín", "Valentino", "Bautista", "Emma", "Ava", "Charlotte", "Sophia", "Liam", "Noah", "Oliver", "Elijah", "James", "Anastasia", "Maria", "Daria", "Sofia", "Polina", "Alexander", "Maxim", "Artem", "Dmitry", "Ivan", "Yinuo", "Yujie", "Xinyi", "Yuhan", "Jingyi", "Jiahao", "Yichen", "Zihan", "Haoyu", "Jingyu"};
+    string[] apellidos={"González", "Rodríguez", "Gómez", "Fernández", "López", "Smith", "Johnson", "Williams", "Brown", "Jones", "Ivanov", "Kuznetsov", "Smirnov", "Popov", "Petrov", "Li", "Wang", "Zhang", "Liu", "Chen"};
+    string nombre=nombres[new Random().Next(nombres.Length)] + " " + apellidos[new Random().Next(apellidos.Length)];
+    return nombre;
+}
+
+// Practica 2 - Ejercicio 6
+// Implemente una función imprimirElementos que reciba un coleccionable y usando el iterador
+// del coleccionable imprima todos los elementos del coleccionable
+static void imprimirElementos(Agregado coleccionable)
+{
+    Console.WriteLine("\nPractica 2 - Ejercicio 6 función imprimirElementos()\n");
+    Iterador iterador = coleccionable.crearIterador();
+    //Tmb se podría hacer con un for(iterador.primero();!iterador.fin();iterador.siguiente())
+    while (!iterador.fin())
+    {
+        Comparable elemento = iterador.actual();
+        iterador.siguiente();
+        Console.WriteLine(elemento);
+    }
+}
+
+
+//Practica 2 - Ejercicio 8
+//Implemente una función cambiarEstrategia que reciba un coleccionable y una estrategia de
+//comparación (implementada en el ejercicio 1) y asigne esa estrategia a todos los elementos del
+//coleccionable
+static void cambiarEstrategia(Agregado coleccionable, EstrategiaComparacion nueva)
+{
+    Iterador iterador = coleccionable.crearIterador();
+    for (iterador.primero(); !iterador.fin(); iterador.siguiente())
+    {
+        Alumno iterado = (Alumno)iterador.actual();
+        iterado.cambiarEstrategia(nueva);
     }
 }

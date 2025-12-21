@@ -3,20 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|c:\\users\\usuario\\source\\repos\\tp_metodologiasdeprogramacion_completo\\tp_metodologiasdeprogramacion_completo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|solutionrelative:tp_metodologiasdeprogramacion_completo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|c:\\users\\usuario\\source\\repos\\tp_metodologiasdeprogramacion_completo\\tp_metodologiasdeprogramacion_completo\\iteradorpromedio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|solutionrelative:tp_metodologiasdeprogramacion_completo\\iteradorpromedio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|c:\\users\\usuario\\source\\repos\\tp_metodologiasdeprogramacion_completo\\tp_metodologiasdeprogramacion_completo\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|solutionrelative:tp_metodologiasdeprogramacion_completo\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|c:\\users\\usuario\\source\\repos\\tp_metodologiasdeprogramacion_completo\\tp_metodologiasdeprogramacion_completo\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|solutionrelative:tp_metodologiasdeprogramacion_completo\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|c:\\users\\usuario\\source\\repos\\tp_metodologiasdeprogramacion_completo\\tp_metodologiasdeprogramacion_completo\\iteradorpila.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|solutionrelative:tp_metodologiasdeprogramacion_completo\\iteradorpila.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|c:\\users\\usuario\\source\\repos\\tp_metodologiasdeprogramacion_completo\\tp_metodologiasdeprogramacion_completo\\agregado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|solutionrelative:tp_metodologiasdeprogramacion_completo\\agregado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|c:\\users\\usuario\\source\\repos\\tp_metodologiasdeprogramacion_completo\\tp_metodologiasdeprogramacion_completo\\iteradorcola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|solutionrelative:tp_metodologiasdeprogramacion_completo\\iteradorcola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|c:\\users\\usuario\\source\\repos\\tp_metodologiasdeprogramacion_completo\\tp_metodologiasdeprogramacion_completo\\cola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|solutionrelative:tp_metodologiasdeprogramacion_completo\\cola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|c:\\users\\usuario\\source\\repos\\tp_metodologiasdeprogramacion_completo\\tp_metodologiasdeprogramacion_completo\\comparable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|solutionrelative:tp_metodologiasdeprogramacion_completo\\comparable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|c:\\users\\usuario\\source\\repos\\tp_metodologiasdeprogramacion_completo\\tp_metodologiasdeprogramacion_completo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8DDC86B-DF38-437F-AD70-AAEF3B282053}|TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo.csproj|solutionrelative:tp_metodologiasdeprogramacion_completo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,49 +42,101 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Persona.cs",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\Persona.cs",
-              "RelativeDocumentMoniker": "TP_MetodologiasDeProgramacion_Completo\\Persona.cs",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\Persona.cs",
-              "RelativeToolTip": "TP_MetodologiasDeProgramacion_Completo\\Persona.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAowCQAAAAWAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "Agregado.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\Agregado.cs",
+              "RelativeDocumentMoniker": "TP_MetodologiasDeProgramacion_Completo\\Agregado.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\Agregado.cs",
+              "RelativeToolTip": "TP_MetodologiasDeProgramacion_Completo\\Agregado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-24T19:40:23.456Z",
-              "IsPinned": true
+              "WhenOpened": "2025-12-12T00:23:59.78Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
+              "Title": "IteradorPila.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\IteradorPila.cs",
+              "RelativeDocumentMoniker": "TP_MetodologiasDeProgramacion_Completo\\IteradorPila.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\IteradorPila.cs",
+              "RelativeToolTip": "TP_MetodologiasDeProgramacion_Completo\\IteradorPila.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T00:23:28.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IteradorPromedio.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\IteradorPromedio.cs",
+              "RelativeDocumentMoniker": "TP_MetodologiasDeProgramacion_Completo\\IteradorPromedio.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\IteradorPromedio.cs",
+              "RelativeToolTip": "TP_MetodologiasDeProgramacion_Completo\\IteradorPromedio.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwC4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:40:34.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Alumno.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\Alumno.cs",
               "RelativeDocumentMoniker": "TP_MetodologiasDeProgramacion_Completo\\Alumno.cs",
               "ToolTip": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\Alumno.cs",
               "RelativeToolTip": "TP_MetodologiasDeProgramacion_Completo\\Alumno.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-24T20:19:02.195Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-11T05:40:04.069Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
+              "Title": "IteradorCola.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\IteradorCola.cs",
+              "RelativeDocumentMoniker": "TP_MetodologiasDeProgramacion_Completo\\IteradorCola.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\IteradorCola.cs",
+              "RelativeToolTip": "TP_MetodologiasDeProgramacion_Completo\\IteradorCola.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:28:51.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cola.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\Cola.cs",
+              "RelativeDocumentMoniker": "TP_MetodologiasDeProgramacion_Completo\\Cola.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\Cola.cs",
+              "RelativeToolTip": "TP_MetodologiasDeProgramacion_Completo\\Cola.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:21:43.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\Program.cs",
               "RelativeDocumentMoniker": "TP_MetodologiasDeProgramacion_Completo\\Program.cs",
               "ToolTip": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\Program.cs",
               "RelativeToolTip": "TP_MetodologiasDeProgramacion_Completo\\Program.cs",
-              "ViewState": "AgIAADIAAAAAAAAAAAAQwEIAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACEAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-24T20:11:41.964Z"
+              "WhenOpened": "2025-11-24T20:11:41.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "Comparable.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\TP_MetodologiasDeProgramacion_Completo\\TP_MetodologiasDeProgramacion_Completo\\Comparable.cs",
               "RelativeDocumentMoniker": "TP_MetodologiasDeProgramacion_Completo\\Comparable.cs",
@@ -77,10 +145,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-24T20:01:27.333Z"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
             }
           ]
         }

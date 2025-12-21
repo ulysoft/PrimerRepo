@@ -8,11 +8,13 @@ namespace TP_MetodologiasDeProgramacion_Completo
 {
     internal class Alumno : Persona
     {
-        private int legajo, promedio; //NOTA: promedio podría ser float u otro tipo pero siento que es sobrecomplicarse
+        private EstrategiaComparacion estrategia;
+        private int legajo, promedio; //NOTA: promedio podría ser float u otro tipo pero siento que es complicarse
         public Alumno(string nombre, int dni, int legajo, int promedio) : base(nombre, dni)
         {
             this.legajo= legajo;
             this.promedio = promedio;
+            this.estrategia=new xLegajo(); //Estrategia de comparacion por defecto
         }
         public int getLegajo()
         {
@@ -28,15 +30,22 @@ namespace TP_MetodologiasDeProgramacion_Completo
         }
         public override bool sosIgual(Comparable x)
         {
-            return this.promedio == ((Alumno)x).getPromedio();
+            //return this.promedio == ((Alumno)x).getPromedio();
+            return estrategia.sosIgual(this, (Alumno)x);
         }
         public override bool sosMayor(Comparable x)
         {
-            return this.promedio > ((Alumno)x).promedio;
+            return estrategia.sosMayor(this, (Alumno)x);
+            //return this.promedio > ((Alumno)x).promedio;
         }
         public override bool sosMenor(Comparable x)
         {
-            return this.promedio < ((Alumno)x).promedio;
+            return estrategia.sosMenor(this, (Alumno)x);
+            //return this.promedio < ((Alumno)x).promedio;
+        }
+        public void cambiarEstrategia(EstrategiaComparacion otra)
+        {
+            this.estrategia=otra;
         }
     }
 }

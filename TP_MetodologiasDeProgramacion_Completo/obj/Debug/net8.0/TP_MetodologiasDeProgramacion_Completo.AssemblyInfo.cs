@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TP_MetodologiasDeProgramacion_Completo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f41708c80ddc6eb6eab95b31cec5d881cee92850")]
 [assembly: System.Reflection.AssemblyProductAttribute("TP_MetodologiasDeProgramacion_Completo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TP_MetodologiasDeProgramacion_Completo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

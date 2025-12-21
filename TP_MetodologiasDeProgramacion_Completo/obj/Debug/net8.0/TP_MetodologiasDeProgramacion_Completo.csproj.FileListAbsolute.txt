@@ -12,3 +12,4 @@ C:\Users\Usuario\source\repos\TP_MetodologiasDeProgramacion_Completo\TP_Metodolo
 C:\Users\Usuario\source\repos\TP_MetodologiasDeProgramacion_Completo\TP_MetodologiasDeProgramacion_Completo\obj\Debug\net8.0\TP_MetodologiasDeProgramacion_Completo.pdb
 C:\Users\Usuario\source\repos\TP_MetodologiasDeProgramacion_Completo\TP_MetodologiasDeProgramacion_Completo\obj\Debug\net8.0\TP_MetodologiasDeProgramacion_Completo.genruntimeconfig.cache
 C:\Users\Usuario\source\repos\TP_MetodologiasDeProgramacion_Completo\TP_MetodologiasDeProgramacion_Completo\obj\Debug\net8.0\ref\TP_MetodologiasDeProgramacion_Completo.dll
+C:\Users\Usuario\source\repos\TP_MetodologiasDeProgramacion_Completo\TP_MetodologiasDeProgramacion_Completo\obj\Debug\net8.0\TP_MetodologiasDeProgramacion_Completo.sourcelink.json

@@ -6,13 +6,19 @@ using System.Threading.Tasks;
 
 namespace TP_MetodologiasDeProgramacion_Completo
 {
-    internal class Pila : Coleccionable
+    internal class Pila : Coleccionable, Agregado
     {
         private List<Comparable> elementos;
         public Pila()
         {
             elementos = new List<Comparable>();
         }
+
+        public Iterador crearIterador()
+        {
+            return new IteradorPila(this);
+        }
+
         public void apilar(Comparable c)
         {
             elementos.Add(c);
@@ -30,6 +36,11 @@ namespace TP_MetodologiasDeProgramacion_Completo
         public bool estaVacia()
         {
             return elementos.Count == 0;
+        }
+
+        public List<Comparable> getElementos()
+        {
+            return elementos;
         }
 
         public int cuantos()
